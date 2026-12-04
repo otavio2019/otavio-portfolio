@@ -1,7 +1,6 @@
 import {
   ArrowRight,
   Check,
-  Code2,
   Github,
   Globe,
   Instagram,
@@ -175,13 +174,13 @@ export function HomeHero() {
           </div>
         </div>
         <div className="panel-card top-card">
-          <div className="mini-label">Em foco agora</div>
+          <div className="mini-label">Foco profissional</div>
           <strong className="hero-panel-title">
-            Interfaces que explicam ideias com clareza.
+            Desenvolvimento frontend com React e TypeScript.
           </strong>
           <p className="hero-panel-copy">
-            React, TypeScript e atenção aos detalhes que fazem uma experiência
-            parecer simples.
+            Interfaces responsivas e aplicações web com atenção à clareza e à
+            experiência de uso.
           </p>
         </div>
       </div>
@@ -287,7 +286,7 @@ export function TechnologiesSection() {
   );
 }
 
-// Projetos selecionados com acesso ao site e ao código-fonte.
+// Estudos de caso selecionados com contexto, telas, site e código-fonte.
 export function ProjectsSection() {
   return (
     <PixelReveal className="pixel-section">
@@ -312,61 +311,88 @@ export function ProjectsSection() {
         <div className="projects-grid">
           {projects.map(project => (
             <article key={project.title} className="project-card">
-              <div className="project-preview pixel-project-preview">
-                <span className="pixel-project-overlay" aria-hidden="true" />
-                <img
-                  src={project.preview}
-                  alt={`Preview visual do projeto ${project.title}`}
-                  width="640"
-                  height="360"
-                  loading="lazy"
-                  decoding="async"
-                />
+              <div
+                className="project-device-previews"
+                role="group"
+                aria-label={`Capturas de tela do projeto ${project.title}`}
+              >
+                <figure className="project-device-preview project-device-desktop">
+                  <figcaption>Computador</figcaption>
+                  <img
+                    src={project.preview}
+                    alt={`${project.title}: visualização em tela de computador`}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+                {project.mobilePreview && (
+                  <figure className="project-device-preview project-device-mobile">
+                    <figcaption>Celular</figcaption>
+                    <img
+                      src={project.mobilePreview}
+                      alt={`${project.title}: visualização em tela de celular`}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                )}
               </div>
               <div className="project-topline">
                 <span>{project.type}</span>
-                <Code2 size={16} />
+                <span className="project-status">{project.status}</span>
               </div>
               <h3>{project.title}</h3>
-              <p>{project.description}</p>
-              <p className="project-impact">
-                <strong>Meu papel:</strong> {project.role}
-                <br />
-                <strong>Foco:</strong> {project.impact}
-              </p>
-              <span className="project-status">{project.status}</span>
-              <div className="project-tags">
-                {project.stack.map(item => (
-                  <span key={item}>{item}</span>
-                ))}
-              </div>
-              <div className="project-links">
-                {project.site && (
-                  <a
-                    href={project.site}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="project-link-label"
-                  >
-                    <Globe size={14} /> Ver site <ArrowRight size={13} />
-                  </a>
-                )}
-                {project.github && (
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="project-link-label"
-                  >
-                    <Github size={14} /> Ver GitHub <ArrowRight size={13} />
-                  </a>
-                )}
-                {project.library && (
-                  <a href={project.library} className="project-link-label">
-                    <ArrowRight size={14} /> Abrir biblioteca{" "}
-                    <ArrowRight size={13} />
-                  </a>
-                )}
+              <p className="project-summary">{project.description}</p>
+              <dl className="project-case-details">
+                <div className="project-case-detail">
+                  <dt>Problema</dt>
+                  <dd>{project.problem}</dd>
+                </div>
+                <div className="project-case-detail">
+                  <dt>Minha contribuição</dt>
+                  <dd>{project.role}</dd>
+                </div>
+                <div className="project-case-detail">
+                  <dt>Decisões</dt>
+                  <dd>{project.decisions}</dd>
+                </div>
+              </dl>
+              <div className="project-card-footer">
+                <div className="project-tags" role="list" aria-label="Tecnologias utilizadas">
+                  {project.stack.map(item => (
+                    <span key={item} role="listitem">{item}</span>
+                  ))}
+                </div>
+                <div className="project-links">
+                  {project.site && (
+                    <a
+                      href={project.site}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="project-link-label"
+                    >
+                      <Globe size={16} aria-hidden="true" /> Ver projeto
+                      <ArrowRight size={14} aria-hidden="true" />
+                    </a>
+                  )}
+                  {project.github && (
+                    <a
+                      href={project.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="project-link-label"
+                    >
+                      <Github size={16} aria-hidden="true" /> Código-fonte
+                      <ArrowRight size={14} aria-hidden="true" />
+                    </a>
+                  )}
+                  {project.library && (
+                    <a href={project.library} className="project-link-label">
+                      <ArrowRight size={16} aria-hidden="true" /> Abrir biblioteca
+                      <ArrowRight size={14} aria-hidden="true" />
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}

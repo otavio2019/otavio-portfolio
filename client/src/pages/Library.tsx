@@ -2,6 +2,18 @@ import { ArrowLeft, ArrowRight, Code2, Github, Globe } from "lucide-react";
 
 const libraryProjects = [
   {
+    title: "CidUp",
+    description: "Sistema colaborativo para registrar denúncias urbanas, informar localização, gerar protocolo e acompanhar solicitações.",
+    category: "Sistema web colaborativo",
+    stack: ["React", "TypeScript", "Vite", "Node.js", "Express", "PostgreSQL", "Prisma"],
+    status: "Projeto publicado",
+    role: "Contribuições registradas: mapa público, notificações, fluxos de localização e assistência por IA na denúncia, recuperação de acesso por e-mail e arquivamento/status.",
+    impact: "Atuação em funcionalidades específicas de registro e acompanhamento; não autoria do sistema completo.",
+    github: "https://github.com/otavio2019/cidup",
+    preview: "/images/cases/cidup-desktop.png",
+    site: "https://cidup.vercel.app/login",
+  },
+  {
     title: "CITI-DE",
     description: "Projeto com foco em interface, organização de conteúdo e experiência de navegação.",
     category: "Interface web",

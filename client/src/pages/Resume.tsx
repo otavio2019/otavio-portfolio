@@ -41,8 +41,8 @@ const courses = [
 
 const projects = [
   { title: "Otávio Portfolio", description: "Portfólio responsivo para apresentar projetos, serviços e evolução profissional.", link: "https://otavio-portfolio.pages.dev" },
-  { title: "CITI-DE", description: "Repaginação de interface com foco em hierarquia visual e organização do conteúdo.", link: "https://citi-de.vercel.app/" },
-  { title: "declara-o", description: "Aplicação web para organizar declarações e informações de forma simples.", link: "https://declara-o-gilt.vercel.app/" },
+  { title: "CITI-DE", description: "Repaginação de interface institucional, com foco na hierarquia visual e organização do conteúdo.", link: "https://citi-de.vercel.app/" },
+  { title: "CidUp", description: "Contribuições em mapa público, notificações, localização e assistência por IA na denúncia, recuperação de acesso e gestão de ocorrências.", link: "https://cidup.vercel.app/login" },
   { title: "Gurps Ficha System", description: "Sistema de gerenciamento de fichas para GURPS 4ª Edição.", link: "https://github.com/otavio2019/Gurps-Ficha-System" },
 ];
 
@@ -70,7 +70,7 @@ export default function Resume() {
           <div>
             <p className="eyebrow"><span className="dot" /> currículo profissional</p>
             <h1>Otávio Augusto<br />Lima de Medeiros</h1>
-            <p className="resume-role">Programador &amp; Designer Gráfico</p>
+            <p className="resume-role">Desenvolvedor web em formação · React, TypeScript e Next.js</p>
           </div>
           <div className="resume-contact-list">
             <a href="tel:+5583999645357"><Phone size={15} /> (83) 99964-5357</a>

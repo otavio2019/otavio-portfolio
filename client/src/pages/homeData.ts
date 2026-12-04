@@ -12,6 +12,8 @@ export interface Service {
 export interface Project {
   title: string;
   description: string;
+  problem: string;
+  decisions: string;
   stack: string[];
   github?: string;
   site?: string;
@@ -21,6 +23,7 @@ export interface Project {
   role: string;
   impact: string;
   preview: string;
+  mobilePreview?: string;
 }
 
 // Serviços oferecidos e áreas de atuação do desenvolvedor.
@@ -50,46 +53,43 @@ export const services: Service[] = [
 // Projetos destacados com seus links, tecnologias e contexto profissional.
 export const projects: Project[] = [
   {
-    title: "feiticeiros homebrew",
-    description:
-      "Plataforma web autoral para organizar conteúdo e transformar uma ideia em uma experiência digital completa.",
-    stack: ["React", "TypeScript", "Express"],
-    github: "https://github.com/otavio2019/feiticeiros-homebrew",
-    site: "https://feiticeiros-homebrew.vercel.app",
-    status: "Em desenvolvimento",
-    type: "Plataforma web",
-    role: "Produto autoral e implementação frontend",
-    impact:
-      "Organização de conteúdo e navegação para uma experiência digital completa.",
-    preview: "/images/homebrew-forge-dashboard-enhanced.png",
-  },
-  {
     title: "CITI-DE",
     description:
-      "Repaginação de interface com foco em hierarquia visual, organização do conteúdo e melhor experiência de uso.",
-    stack: ["Frontend", "UI", "Design System"],
+      "Portal institucional da Secretaria de Ciência, Tecnologia, Inovação e Desenvolvimento Econômico de Patos.",
+    problem:
+      "Reunir serviços, programas e informações institucionais em um portal fácil de percorrer por cidadãos, empresas e instituições.",
+    decisions:
+      "A interface separa acessos rápidos, serviços e programas, e apresenta caminhos para cidadãos, empresas e instituições.",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS 4"],
     github: "https://github.com/otavio2019/CITI-DE",
     site: "https://citi-de.vercel.app/",
     status: "Projeto publicado",
     type: "Interface web",
-    role: "Repaginação de interface e hierarquia visual",
+    role: "Repaginação da interface e reorganização da hierarquia visual.",
     impact:
-      "Conteúdo mais organizado e leitura mais clara para quem acessa a plataforma.",
-    preview: "/images/citi-de-preview.png",
+      "Conteúdo institucional estruturado para facilitar a descoberta de serviços e iniciativas municipais.",
+    preview: "/images/cases/citi-de-desktop.png",
+    mobilePreview: "/images/cases/citi-de-mobile.png",
   },
   {
-    title: "declara-o",
+    title: "CidUp",
     description:
-      "Aplicação web para organizar declarações e registrar informações de forma simples, com espaço para evoluir a experiência do usuário.",
-    stack: ["Next.js", "Supabase", "TypeScript"],
-    github: "https://github.com/otavio2019/declara-o",
-    site: "https://declara-o-gilt.vercel.app/",
-    status: "Em desenvolvimento",
-    type: "Aplicação web",
-    role: "Desenvolvimento de aplicação e organização de fluxos",
+      "Sistema colaborativo de denúncias urbanas para aproximar moradores e órgãos responsáveis pela cidade.",
+    problem:
+      "Registrar problemas urbanos com localização e protocolo, e permitir que a pessoa acompanhe o andamento da solicitação.",
+    decisions:
+      "O produto combina mapa público, protocolo e notificações para dar contexto ao acompanhamento, com fluxos distintos para cidadãos e responsáveis.",
+    stack: ["React", "TypeScript", "Vite", "Node.js", "Express", "PostgreSQL", "Prisma", "Docker"],
+    github: "https://github.com/otavio2019/cidup",
+    site: "https://cidup.vercel.app/login",
+    status: "Projeto publicado",
+    type: "Sistema web colaborativo",
+    role:
+      "Minha contribuição: mapa público e notificações; fluxos de localização e assistência por IA na denúncia; recuperação de acesso por e-mail; arquivamento e tratamento de status.",
     impact:
-      "Registro de informações em uma experiência simples e objetiva.",
-    preview: "/images/declara-coracao.png",
+      "Contribuições em recursos de registro e acompanhamento de denúncias, sem atribuir a mim a autoria do sistema completo.",
+    preview: "/images/cases/cidup-desktop.png",
+    mobilePreview: "/images/cases/cidup-mobile.png",
   },
 ];
 
