@@ -4346,3 +4346,79 @@ body {
     scroll-behavior: auto;
   }
 }
+.home-services-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 0 auto 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.home-services-link .button {
+  flex: 0 0 auto;
+  padding: 0.72rem 1rem;
+  font-size: 0.88rem;
+}
+
+.services-handoff {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  min-height: 62vh;
+  padding-top: 72px;
+  padding-bottom: 88px;
+}
+
+.services-handoff h1 {
+  max-width: 760px;
+  margin-top: 20px;
+  font-size: clamp(2.6rem, 7vw, 5rem);
+  line-height: 1;
+}
+
+.services-handoff-copy {
+  max-width: 560px;
+  margin: 20px 0 28px;
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+.services-handoff-home-link {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .home-services-link {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px 0;
+  }
+
+  .home-services-link .button {
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  .services-handoff-page .site-header {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .services-handoff-home-link {
+    gap: 5px;
+    padding: 0.65rem 0.75rem;
+    font-size: 0.8rem;
+  }
+
+  .services-handoff {
+    min-height: 58vh;
+    padding-top: 56px;
+    padding-bottom: 72px;
+  }
+}

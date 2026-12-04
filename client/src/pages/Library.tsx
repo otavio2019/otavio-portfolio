@@ -73,7 +73,6 @@ export default function Library() {
         </a>
         <nav className="nav library-nav" aria-label="Navegação da biblioteca">
           <a href="/">Portfólio</a>
-          <a href="/servicos">Serviços</a>
           <a href="https://github.com/otavio2019" target="_blank" rel="noreferrer">GitHub</a>
         </nav>
       </header>
