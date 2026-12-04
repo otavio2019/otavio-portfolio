@@ -59,11 +59,10 @@ export default function Home() {
         <ServicesSection />
         <TechnologiesSection />
         <ProjectsSection />
-        <ContactSection onSubmit={handleContactSubmit} />
 
-        {/* A contratação acontece no site comercial da EvoAvança. */}
+        {/* Chamada discreta, próxima aos projetos e ao contato; contratação fora do portfólio. */}
         <aside className="home-services-link section" aria-label="Contratação de serviços">
-          <span>Para conhecer opções de contratação</span>
+          <span>Quer saber mais sobre meus serviços?</span>
           <a
             className="button secondary"
             href="https://evoavanca-digital.evoavanca.workers.dev/"
@@ -73,6 +72,7 @@ export default function Home() {
             Conheça meus serviços
           </a>
         </aside>
+        <ContactSection onSubmit={handleContactSubmit} />
       </main>
 
       <HomeFooter />

@@ -75,7 +75,7 @@ export function HomeHeader({
   onNavigate,
 }: HeaderProps) {
   return (
-    <header className="site-header">
+    <header className="site-header home-site-header">
       <a href="#top" className="brand" aria-label="Voltar ao início">
         <img
           className="brand-logo"

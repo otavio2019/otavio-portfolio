@@ -3,13 +3,12 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 type PixelRevealProps = {
   children: ReactNode;
   className?: string;
-  delay?: number;
 };
 
-const PIXEL_ROWS = 14;
-const PIXEL_COLUMNS = 20;
+const PIXEL_ROWS = 8;
+const PIXEL_COLUMNS = 10;
 
-export default function PixelReveal({ children, className = "", delay = 0 }: PixelRevealProps) {
+export default function PixelReveal({ children, className = "" }: PixelRevealProps) {
   const elementRef = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -48,7 +47,6 @@ export default function PixelReveal({ children, className = "", delay = 0 }: Pix
     <div
       ref={elementRef}
       className={`pixel-reveal ${isVisible ? "is-visible" : ""} ${className}`.trim()}
-      style={{ "--pixel-delay": `${delay}ms` } as CSSProperties}
     >
       <span className="pixel-reveal-layer" aria-hidden="true">
         {pixels}

@@ -1,4 +1,4 @@
-/* As seções são construídas em pixels, da primeira fileira até a última. */
+/* Textura pixel discreta; a camada fica atrás do conteúdo em todos os estados. */
 .pixel-reveal {
   position: relative;
   isolation: isolate;
@@ -7,36 +7,31 @@
 .pixel-reveal-content {
   position: relative;
   z-index: 1;
-  opacity: 0;
-  transform: translateY(8px);
-  transition: opacity 180ms ease-out var(--pixel-delay, 0ms), transform 220ms cubic-bezier(0.22, 1, 0.36, 1) var(--pixel-delay, 0ms);
 }
 
 .pixel-reveal-layer {
   position: absolute;
   inset: 0;
-  z-index: 2;
+  z-index: 0;
   display: grid;
-  grid-template-columns: repeat(20, 1fr);
-  grid-template-rows: repeat(14, 1fr);
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-template-rows: repeat(8, minmax(0, 1fr));
   gap: 4px;
   padding: 4px;
-  pointer-events: none;
   overflow: hidden;
-  background: transparent;
+  pointer-events: none;
 }
 
 .pixel-cell {
   min-width: 0;
   min-height: 0;
-  opacity: 1;
   background: var(--pixel-cell-color, #39d8ff);
   box-shadow: inset -1px -1px 0 rgba(5, 7, 12, 0.26);
-  opacity: 0.86;
+  opacity: 0.24;
   transform: scale(1);
   transform-origin: center;
-  transition: opacity 90ms ease-out, transform 140ms cubic-bezier(0.22, 1, 0.36, 1);
-  transition-delay: calc(var(--pixel-delay, 0ms) + var(--pixel-index) * 8ms);
+  transition: opacity 180ms ease-out, transform 180ms ease-out;
+  transition-delay: calc(var(--pixel-index) * 1ms);
 }
 
 .pixel-cell:nth-child(3n) {
@@ -47,104 +42,17 @@
   --pixel-cell-color: #101827;
 }
 
-.pixel-reveal.is-visible .pixel-reveal-content {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 .pixel-reveal.is-visible .pixel-cell {
   opacity: 0;
-  transform: scale(0.72);
-}
-
-.pixel-reveal.is-visible .pixel-reveal-layer {
-  background: transparent;
-}
-
-.pixel-project-preview {
-  position: relative;
-  overflow: hidden;
-}
-
-.pixel-project-preview img {
-  opacity: 0.35;
-  transform: scale(1.04);
-  filter: saturate(0.65) contrast(1.18);
-  transition: opacity 360ms ease-out, transform 520ms cubic-bezier(0.22, 1, 0.36, 1), filter 360ms ease-out;
-}
-
-.pixel-project-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background-color: rgba(110, 231, 255, 0.16);
-  background-image:
-    linear-gradient(90deg, transparent 50%, rgba(139, 92, 246, 0.72) 50%),
-    linear-gradient(0deg, transparent 50%, rgba(5, 7, 12, 0.7) 50%);
-  background-size: 12px 12px;
-  mix-blend-mode: screen;
-  opacity: 1;
-  transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.pixel-reveal.is-visible .pixel-project-preview img {
-  opacity: 1;
-  transform: scale(1);
-  filter: saturate(0.78) contrast(1.08);
-}
-
-.pixel-reveal.is-visible .pixel-project-overlay {
-  opacity: 0;
-}
-
-@media (max-width: 560px) {
-  .pixel-reveal-content {
-    transform: translateY(12px);
-    transition-duration: 260ms;
-  }
-
-  .pixel-reveal-layer {
-    grid-template-columns: repeat(12, 1fr);
-    grid-template-rows: repeat(18, 1fr);
-    gap: 3px;
-    padding: 3px;
-  }
-
-  .pixel-cell {
-    transition-duration: 80ms;
-    transition-delay: calc(var(--pixel-delay, 0ms) + var(--pixel-index) * 5ms);
-  }
-
-  .pixel-project-overlay {
-    background-size: 7px 7px;
-    transition-duration: 760ms;
-  }
-
-  .pixel-project-preview img {
-    opacity: 0.18;
-    transform: scale(1.08);
-    transition-duration: 520ms;
-  }
+  transform: scale(0.82);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pixel-reveal-content,
-  .pixel-reveal-layer,
-  .pixel-reveal .pixel-cell,
-  .pixel-project-preview img,
-  .pixel-project-overlay {
-    transition: none;
-    transform: none;
-  }
-
-  .pixel-reveal-content,
-  .pixel-reveal.is-visible .pixel-project-preview img {
-    opacity: 1;
-  }
-
-  .pixel-reveal-layer,
-  .pixel-project-overlay {
+  .pixel-reveal-layer {
     display: none;
+  }
+
+  .pixel-cell {
+    transition: none;
   }
 }
