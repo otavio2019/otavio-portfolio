@@ -176,11 +176,11 @@ export function HomeHero() {
         <div className="panel-card top-card">
           <div className="mini-label">Foco profissional</div>
           <strong className="hero-panel-title">
-            Desenvolvimento frontend com React e TypeScript.
+            Desenvolvimento full-stack de sistemas e aplicações web.
           </strong>
           <p className="hero-panel-copy">
-            Interfaces responsivas e aplicações web com atenção à clareza e à
-            experiência de uso.
+            Soluções de ponta a ponta, do backend e banco de dados às
+            interfaces, com foco em funcionalidade e experiência de uso.
           </p>
         </div>
       </div>
