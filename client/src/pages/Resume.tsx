@@ -51,6 +51,7 @@ const courses = [
   "Aplicações Web com Python (60h) — Senac Paraíba (2023)",
   "Segurança da Informação para Internet das Coisas / IoT (40h) — Senac Paraíba (2023)",
   "Sistemas Operacionais Cliente, Aplicativos de Escritório e Periféricos (72h) — Senac Paraíba (2023)",
+  "Eventos acadêmicos — 2º, 3º e 4º ADS Experience e 4º ADS Connection, somando cerca de 148h (UNIFIP, 2023–2025)",
   "Operacional (Windows, Office, Internet) — Millenium Formação Profissional (2018)",
   "Gestão Empresarial — atendimento ao cliente, vendas, telemarketing e RH — Millenium (2018)",
   "Curso Básico de Brigada de Incêndio / NR 23 (6h) — Tiro de Guerra 07-002 (2023)",
@@ -100,6 +101,18 @@ const diplomas: Diploma[] = [
     image: "/images/diplomas/ao-merito.jpg",
   },
   {
+    title: "Formação de Cabo Reservista",
+    institution: "Exército Brasileiro · Tiro de Guerra 07-002",
+    year: "2023",
+    image: "/images/diplomas/formacao-cabo.jpg",
+  },
+  {
+    title: "4º ADS Experience — Comissão de Organização",
+    institution: "UNIFIP · Curso de ADS · 20h",
+    year: "2025",
+    image: "/images/diplomas/unifip-ads-experience.jpg",
+  },
+  {
     title: "Aplicações Web com Python (60h)",
     institution: "Senac Paraíba",
     year: "2023",
@@ -122,6 +135,12 @@ const diplomas: Diploma[] = [
     institution: "Tiro de Guerra 07-002",
     year: "2023",
     image: "/images/diplomas/brigada-incendio.jpg",
+  },
+  {
+    title: "Operacional e Gestão Empresarial (160h)",
+    institution: "Millenium Formação Profissional",
+    year: "2018",
+    image: "/images/diplomas/millenium.jpg",
   },
 ];
 
@@ -288,13 +307,13 @@ export default function Resume() {
               <div className="resume-course-list">
                 <h3>Tecnologia e programação</h3>
                 <ul>
-                  {courses.slice(0, 4).map(course => (
+                  {courses.slice(0, 5).map(course => (
                     <li key={course}>{course}</li>
                   ))}
                 </ul>
                 <h3>Gestão e administrativo</h3>
                 <ul>
-                  {courses.slice(4).map(course => (
+                  {courses.slice(5).map(course => (
                     <li key={course}>{course}</li>
                   ))}
                 </ul>

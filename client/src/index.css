@@ -4069,8 +4069,8 @@ body {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: cover;
-  background: #0d1420;
+  object-fit: contain;
+  background: #f4f7fb;
   transition: transform 0.35s ease;
 }
 
@@ -4082,15 +4082,15 @@ body {
   display: grid;
   place-content: center;
   gap: 8px;
-  border-bottom: 1px dashed rgba(57, 216, 255, 0.28);
+  border-bottom: 1px dashed rgba(7, 89, 133, 0.25);
   background:
     repeating-linear-gradient(
       135deg,
-      rgba(57, 216, 255, 0.06) 0 12px,
+      rgba(7, 89, 133, 0.06) 0 12px,
       transparent 12px 24px
     ),
-    #0b1220;
-  color: var(--primary);
+    #eef4fa;
+  color: #0e7490;
   font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -4305,7 +4305,7 @@ body {
   }
 
   .diploma-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 10px;
   }
 
@@ -4330,10 +4330,6 @@ body {
 
   .diploma-card p {
     color: #374151;
-  }
-
-  .resume-diplomas {
-    break-inside: avoid;
   }
 
   .resume-course-list h3 {
