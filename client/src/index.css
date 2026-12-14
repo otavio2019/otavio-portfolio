@@ -3888,7 +3888,7 @@ body {
 
 .resume-heading h1 {
   margin-top: 14px;
-  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-size: clamp(2.2rem, 4.2vw, 3.5rem);
   letter-spacing: -0.07em;
   line-height: 0.95;
 }
@@ -4019,6 +4019,101 @@ body {
   font-size: 0.82rem;
 }
 
+.resume-identity {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.resume-photo {
+  flex: 0 0 auto;
+  width: 132px;
+  height: 176px;
+  border: 2px solid rgba(57, 216, 255, 0.45);
+  border-radius: 14px;
+  background: #0d1420;
+  object-fit: cover;
+  object-position: 50% 22%;
+  box-shadow: 0 14px 30px rgba(3, 7, 18, 0.4);
+}
+
+.resume-section-note {
+  margin: -6px 0 18px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.diploma-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 18px;
+}
+
+.diploma-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  overflow: hidden;
+  break-inside: avoid;
+}
+
+.diploma-thumb-link {
+  display: block;
+  overflow: hidden;
+}
+
+.diploma-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #0d1420;
+  transition: transform 0.35s ease;
+}
+
+.diploma-thumb-link:hover .diploma-thumb {
+  transform: scale(1.04);
+}
+
+.diploma-thumb-empty {
+  display: grid;
+  place-content: center;
+  gap: 8px;
+  border-bottom: 1px dashed rgba(57, 216, 255, 0.28);
+  background:
+    repeating-linear-gradient(
+      135deg,
+      rgba(57, 216, 255, 0.06) 0 12px,
+      transparent 12px 24px
+    ),
+    #0b1220;
+  color: var(--primary);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.diploma-card figcaption {
+  padding: 12px 14px 16px;
+}
+
+.diploma-card h3 {
+  color: var(--text);
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.diploma-card p {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
 @media (max-width: 880px) {
   .resume-document {
     padding: 40px;
@@ -4063,8 +4158,19 @@ body {
     padding-bottom: 24px;
   }
 
+  .resume-identity {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .resume-photo {
+    width: 108px;
+    height: 144px;
+  }
+
   .resume-heading h1 {
-    font-size: clamp(2.6rem, 13vw, 4rem);
+    font-size: clamp(2rem, 9.5vw, 3.2rem);
   }
 
   .resume-contact-list {
@@ -4090,6 +4196,11 @@ body {
     display: block;
     margin-top: 6px;
   }
+
+  .diploma-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 14px;
+  }
 }
 
 @media print {
@@ -4110,6 +4221,36 @@ body {
   .no-print,
   .site-footer {
     display: none !important;
+  }
+
+  .skip-link {
+    display: none !important;
+  }
+
+  .resume-item,
+  .diploma-card {
+    break-inside: avoid;
+  }
+
+  .resume-section h2 {
+    break-after: avoid;
+  }
+
+  /* No papel as colunas viram um fluxo único, evitando páginas quase vazias. */
+  .resume-columns {
+    display: block;
+  }
+
+  .resume-section {
+    margin-top: 26px;
+  }
+
+  .resume-item {
+    padding-bottom: 14px;
+  }
+
+  .resume-item + .resume-item {
+    margin-top: 14px;
   }
 
   .resume-document {
@@ -4150,6 +4291,49 @@ body {
     border-color: #94a3b8;
     background: #f1f5f9;
     color: #1e293b;
+  }
+
+  .resume-photo {
+    width: 104px;
+    height: 139px;
+    border-color: #94a3b8;
+    box-shadow: none;
+  }
+
+  .resume-section-note {
+    display: none;
+  }
+
+  .diploma-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .diploma-card {
+    border-color: #cbd5e1;
+    background: #fff;
+  }
+
+  .diploma-thumb {
+    background: #f1f5f9;
+  }
+
+  .diploma-thumb-empty {
+    border-bottom-color: #cbd5e1;
+    background: #f1f5f9;
+    color: #075985;
+  }
+
+  .diploma-card h3 {
+    color: #111827;
+  }
+
+  .diploma-card p {
+    color: #374151;
+  }
+
+  .resume-diplomas {
+    break-inside: avoid;
   }
 
   .resume-course-list h3 {
