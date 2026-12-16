@@ -35,7 +35,7 @@ const experiences = [
   },
   {
     title: "Estagiário de Recepção — Live Academia",
-    period: "10 meses · Atual",
+    period: "24 nov. 2025 – 2 out. 2026",
     description:
       "Atendimento direto ao público, suporte administrativo, resolução de dúvidas e encaminhamento de demandas diárias, aplicando comunicação, organização e trabalho em equipe.",
   },
@@ -225,8 +225,8 @@ export default function Resume() {
               className="resume-photo"
               src="/images/foto-otavio-curriculo.jpg"
               alt="Foto de Otávio Augusto Lima de Medeiros"
-              width="600"
-              height="800"
+              width="1584"
+              height="2816"
               loading="eager"
               decoding="async"
             />
@@ -267,8 +267,8 @@ export default function Resume() {
         <section className="resume-section resume-summary">
           <h2>Objetivo profissional</h2>
           <p>
-            Atuar como desenvolvedor web, unindo a formação em Análise e
-            Desenvolvimento de Sistemas à prática em projetos reais — do portal
+            Atuar como desenvolvedor web, aplicando a formação em Análise e
+            Desenvolvimento de Sistemas e a experiência em projetos reais — do portal
             institucional da CITI-DE a sistemas colaborativos como o CidUp.
             Busco evoluir continuamente em React, TypeScript e Next.js,
             contribuindo com código organizado, interfaces claras e atenção ao
@@ -283,7 +283,7 @@ export default function Resume() {
               <div className="resume-item">
                 <div className="resume-item-heading">
                   <h3>Análise e Desenvolvimento de Sistemas</h3>
-                  <span>Cursando · 5º período</span>
+                  <span>Graduado</span>
                 </div>
                 <p>UNIFIP — Centro Universitário de Patos.</p>
               </div>
@@ -351,8 +351,8 @@ export default function Resume() {
             <section className="resume-section">
               <h2>Informações adicionais</h2>
               <p>
-                Desenvolvedor web e designer gráfico em formação, com
-                experiência em desenvolvimento de interfaces (React, TypeScript
+                Desenvolvedor web e designer gráfico, graduado em Análise e
+                Desenvolvimento de Sistemas, com experiência em interfaces (React, TypeScript
                 e Next.js), atendimento, organização administrativa e criação
                 de artes e identidade visual.
               </p>

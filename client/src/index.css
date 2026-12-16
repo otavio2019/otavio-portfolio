@@ -341,7 +341,7 @@ h2 span {
   width: 100%;
   height: 390px;
   object-fit: cover;
-  object-position: center 15%;
+  object-position: center 8%;
   filter: saturate(0.78) contrast(1.08);
 }
 
@@ -4033,7 +4033,7 @@ body {
   border-radius: 14px;
   background: #0d1420;
   object-fit: cover;
-  object-position: 50% 22%;
+  object-position: 50% 0%;
   box-shadow: 0 14px 30px rgba(3, 7, 18, 0.4);
 }
 
@@ -4206,7 +4206,7 @@ body {
 @media print {
   @page {
     size: A4;
-    margin: 14mm;
+    margin: 12mm;
   }
 
   :root {
@@ -4216,6 +4216,11 @@ body {
   body {
     background: #fff !important;
     color: #111827 !important;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .no-print,
@@ -4242,29 +4247,45 @@ body {
   }
 
   .resume-section {
-    margin-top: 26px;
+    margin-top: 12px;
+  }
+
+  .resume-section h2 {
+    margin-bottom: 8px;
+    font-size: 8pt;
   }
 
   .resume-item {
-    padding-bottom: 14px;
+    padding-bottom: 8px;
   }
 
   .resume-item + .resume-item {
-    margin-top: 14px;
+    margin-top: 8px;
   }
 
   .resume-document {
     width: 100%;
+    max-width: none;
     margin: 0;
     padding: 0;
     border: 0;
     border-radius: 0;
     background: #fff;
     box-shadow: none;
+    color: #111827;
+    font-size: 9pt;
+    line-height: 1.4;
   }
 
   .resume-heading {
+    gap: 18px;
+    padding-bottom: 18px;
     border-bottom-color: #111827;
+  }
+
+  .resume-heading h1 {
+    font-size: 24pt;
+    line-height: 1;
   }
 
   .resume-heading h1,
@@ -4287,10 +4308,17 @@ body {
     color: #374151 !important;
   }
 
+  .resume-section p,
+  .resume-item p {
+    line-height: 1.4;
+  }
+
   .resume-skills span {
     border-color: #94a3b8;
     background: #f1f5f9;
     color: #1e293b;
+    padding: 4px 6px;
+    font-size: 7.5pt;
   }
 
   .resume-photo {
@@ -4306,7 +4334,7 @@ body {
 
   .diploma-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 10px;
+    gap: 7px;
   }
 
   .diploma-card {
@@ -4316,6 +4344,8 @@ body {
 
   .diploma-thumb {
     background: #f1f5f9;
+    height: 52px;
+    aspect-ratio: auto;
   }
 
   .diploma-thumb-empty {
@@ -4326,10 +4356,19 @@ body {
 
   .diploma-card h3 {
     color: #111827;
+    font-size: 7.5pt;
+    line-height: 1.2;
   }
 
   .diploma-card p {
     color: #374151;
+    margin-top: 2px;
+    font-size: 7pt;
+    line-height: 1.2;
+  }
+
+  .diploma-card figcaption {
+    padding: 6px 8px;
   }
 
   .resume-course-list h3 {
@@ -4338,6 +4377,9 @@ body {
 
   .resume-course-list ul {
     color: #374151;
+    gap: 4px;
+    font-size: 8.5pt;
+    line-height: 1.35;
   }
 
   .resume-item {
@@ -4346,6 +4388,13 @@ body {
 
   a {
     text-decoration: none;
+  }
+
+  .resume-section,
+  .resume-item,
+  .diploma-card {
+    orphans: 3;
+    widows: 3;
   }
 }
 

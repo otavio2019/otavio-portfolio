@@ -163,14 +163,14 @@ export function HomeHero() {
           <img
             src="/images/Foto_Otavio.jpeg"
             alt="Otávio Augusto, desenvolvedor web"
-            width="640"
-            height="800"
+            width="1584"
+            height="2816"
             loading="eager"
             decoding="async"
           />
           <div className="hero-photo-caption">
             <span>Otávio Augusto</span>
-            <small>desenvolvedor web em formação</small>
+            <small>graduado em ADS · desenvolvedor web</small>
           </div>
         </div>
         <div className="panel-card top-card">
@@ -200,9 +200,9 @@ export function AboutSection() {
               DESENVOLVIMENTO WEB <span>+</span> APRENDIZADO CONTÍNUO
             </div>
             <p>
-              Sou estudante de Análise e Desenvolvimento de Sistemas e
-              desenvolvedor web em formação, com foco em criar interfaces
-              claras, responsivas e funcionais.
+              Sou graduado em Análise e Desenvolvimento de Sistemas pela UNIFIP
+              e desenvolvedor web, com foco em criar interfaces claras,
+              responsivas e funcionais.
             </p>
             <div className="about-points">
               {aboutHighlights.map(point => (
@@ -525,7 +525,7 @@ export function HomeFooter() {
         />
         <span className="brand-name">Otávio Augusto</span>
       </div>
-      <p>Desenvolvedor web em formação</p>
+      <p>Graduado em ADS · Desenvolvedor web</p>
       <a href="#top">Voltar ao topo</a>
     </footer>
   );
